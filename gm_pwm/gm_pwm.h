@@ -21,10 +21,10 @@ extern "C"
 
 #define GM_PWM_VERSION_MAJOR 1
 #define GM_PWM_VERSION_MINOR 0
-#define GM_PWM_VERSION_PATCH 0
+#define GM_PWM_VERSION_PATCH 1
 
 // PWM 极性
-typedef enum gm_pwm_polarity
+typedef enum _gm_pwm_polarity_e
 {
     E_GM_PWM_POLARITY_NORMAL = 0, // 正极性：高电平负载导通，低电平负载关闭
     E_GM_PWM_POLARITY_INVERSED,   // 负极性：低电平负载导通，高电平负载关闭
